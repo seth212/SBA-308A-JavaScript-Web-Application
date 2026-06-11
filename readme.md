@@ -14,7 +14,7 @@ Pagination - Users can navigate through available dog images using Previous and 
 Technologies Used.
 HTML5
 CSS3
-JavaScript (ES6+)
+JavaScript Modules
 Fetch API
 Async/Await
 ES6 Modules
