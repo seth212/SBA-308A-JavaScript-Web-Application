@@ -37,14 +37,14 @@ input {
 button {
   padding: 12px 16px;
   border: none;
-  background: #2563eb;
+  background: rgb(61, 61, 180);
   color: white;
   cursor: pointer;
   border-radius: 6px;
 }
 
 button:hover {
-  background: #1d4ed8;
+  background: blue;
 }
 
 button:disabled {
@@ -68,7 +68,6 @@ button:disabled {
   background: white;
   border-radius: 10px;
   padding: 1rem;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .card img {
@@ -88,8 +87,6 @@ button:disabled {
 
 .pagination {
   display: flex;
-  justify-content: center;
+  justify-content: space-evenly;
   align-items: center;
-  gap: 15px;
-  margin: 2rem 0;
 }
