@@ -1,29 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dog Breed Explorer</title>
-    <link rel="stylesheet" href="./style.css">
-    <script type="module" src="./main.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog Breed Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Dog Breed Explorer</h1>
-        <p>Search dog breeds, view images, and save your favorites</p>
-    </header>
-    <div id="search-section">
-        <input id="searchInput" type="text" placeholder="Search dog breeds">
-        <button id="searchBtn">Search</button>
-    </div>
+  <header>
+    <h1>Dog Breed Explorer</h1>
+    <p>Search dog breeds, view images, and save your favorites.</p>
+  </header>
 
-    <div>
-        <button id="prevBtn">Previous</button>
-        <span id="pageNumber">Page 1</span>
-        <button id="NextBtn">Next</button>
-    </div>
+  <main>
+    <section class="search-section">
+      <input id="searchInput" type="text" placeholder="Search breed, ex: husky" />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section id="message"></section>
+
+    <section id="gallery" class="gallery"></section>
+
+    <section class="pagination">
+      <button id="prevBtn">Previous</button>
+      <span id="pageNumber">Page 1</span>
+      <button id="nextBtn">Next</button>
+    </section>
 
     <h2>Favorites</h2>
     <section id="favorites" class="gallery"></section>
+  </main>
 </body>
 </html>
