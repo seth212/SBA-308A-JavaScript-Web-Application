@@ -21,3 +21,9 @@ ES6 Modules
 The Dog API
 
 Date: 6/10/2026
+
+CONTACT:
+
+Email: sdarkwah126@gmail.com
+
+GitHub account: https://github.com/seth212/
