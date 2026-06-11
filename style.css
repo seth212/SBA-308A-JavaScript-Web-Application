@@ -5,14 +5,12 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f6f8;
-  color: #1f2937;
 }
 
 header {
   text-align: center;
   padding: 2rem 1rem;
-  background: #111827;
+  background: #465472;
   color: white;
 }
 
@@ -41,15 +39,6 @@ button {
   color: white;
   cursor: pointer;
   border-radius: 6px;
-}
-
-button:hover {
-  background: blue;
-}
-
-button:disabled {
-  background: #9ca3af;
-  cursor: not-allowed;
 }
 
 #message {
