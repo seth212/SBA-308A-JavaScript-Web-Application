@@ -1,27 +1,25 @@
-import { addFavorite, getFavorites } from "./api.js";
-import { renderFavorites, showMessage } from "./ui.js";
+import { renderDogCards, showMessage } from "./ui.js";
 
-export async function handleFavoriteClick(event, favoritesElement, messageElement) {
+let favoriteDogs = [];
+
+export function handleFavoriteClick(event, favoritesElement, messageElement, currentDog, currentBreed) {
   if (!event.target.classList.contains("favorite-btn")) {
     return;
   }
 
-  const imageId = event.target.dataset.imageId;
+  const alreadyFavorited = favoriteDogs.some((dog) => dog.id === currentDog.id);
 
-  try {
-    await addFavorite(imageId);
-    showMessage(messageElement, "Dog added to favorites!");
-    await loadFavorites(favoritesElement, messageElement);
-  } catch (error) {
-    showMessage(messageElement, error.message);
+  if (alreadyFavorited) {
+    showMessage(messageElement, "This dog is already in favorites.");
+    return;
   }
+
+  favoriteDogs.push(currentDog);
+
+  renderDogCards(favoritesElement, favoriteDogs, currentBreed);
+  showMessage(messageElement, "Dog added to favorites!");
 }
 
-export async function loadFavorites(favoritesElement, messageElement) {
-  try {
-    const favorites = await getFavorites();
-    renderFavorites(favoritesElement, favorites);
-  } catch (error) {
-    showMessage(messageElement, error.message);
-  }
+export function loadFavorites(favoritesElement, messageElement) {
+  renderDogCards(favoritesElement, favoriteDogs, null);
 }

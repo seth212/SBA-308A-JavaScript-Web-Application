@@ -15,7 +15,8 @@ export async function searchBreed(searchText) {
   return response.json();
 }
 
-export async function getDogImagesByBreed(breedId, page = 0, limit = 6) {
+export async function getDogImagesByBreed(breedId, page = 0, limit = 8) {
+    
   const response = await fetch(
     `${BASE_URL}/images/search?breed_ids=${breedId}&limit=${limit}&has_breeds=1&include_breeds=true`,
     {

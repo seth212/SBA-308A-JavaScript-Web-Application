@@ -15,6 +15,7 @@ let breeds = [];
 let currentBreed = null;
 let currentBreedId = null;
 let currentPage = 0;
+let currentDog = null;
 
 async function startApp() {
   try {
@@ -52,8 +53,11 @@ async function loadDogs() {
     gallery.innerHTML = ''
     const dogs = await getDogImagesByBreed(currentBreedId, currentPage);
 
-console.log("Current Breed:", currentBreed.name);
-console.log("First Dog:", dogs[0]);
+console.log("Breed ID:", currentBreedId);
+console.log("Dogs:", dogs);
+
+
+
 
     renderDogCards(gallery, dogs, currentBreed);
     pageNumber.textContent = `Page ${currentPage + 1}`;
