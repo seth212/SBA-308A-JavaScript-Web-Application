@@ -1,38 +1,22 @@
-PROJECT NAME: Document Object Model SBA
+PROJECT NAME: Dog Breed Explorer
 
 DESCRIPTION:
-Lucky Number Grid Game is an interactive browser-based game built with HTML, CSS, and JavaScript. Players flip mystery boxes on a grid to reveal hidden random numbers. The first number revealed becomes the player’s lucky number, and the objective is to continue flipping boxes until another box matches that lucky number.
-
-The project focuses heavily on DOM manipulation, event listeners, animations, audio integration, and game logic using JavaScript.
+Dog Breed Explorer is a single-page web application that allows users to search for dog breeds and view information about them, including breed characteristics and images. Users can also save their favorite dogs to a favorites section for quick access.
 
 FEATURES:
+Search for Dog Breeds- Users can search for a dog breed using the search bar. The application retrieves breed information and displays relevant dog images and details.
+Each dog card displays, Breed Name, Temperament, Life Span, Breed Image
 
-- Dynamic 100-box interactive grid
-- Random number generation
-- Flip animations on box click
-- Lucky number system
-- Win detection logic
-- Sound effects on clicks
-- Background suspense music
-- Navigation bar interactions
-- Form validation system
-- Error handling and display system
-- Responsive flexbox layout
+Favorites - Users can add dogs to their favorites list by clicking the "Add to Favorites" button. Favorited dogs are displayed in a dedicated favorites section.
 
-TECHNOLOGIES USED:
+Pagination - Users can navigate through available dog images using Previous and Next buttons.
 
-- JavaScript
-- HTML
-- CSS
-- Document Object Model
-- Browser Object Model
-- VS Code
+Technologies Used.
+HTML5
+CSS3
+JavaScript (ES6+)
+Fetch API
+Async/Await
+ES6 Modules
+The Dog API
 
-Created by: Seth Darkwah
-Date: 5/31/2026
-
-CONTACT:
-
-Email: sdarkwah126@gmail.com
-
-GitHub account: https://github.com/seth212/
